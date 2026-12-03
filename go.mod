@@ -3,7 +3,7 @@ module github.com/grokify/gogithub
 go 1.26.0
 
 require (
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/google/go-github/v89 v89.0.0
 	github.com/grokify/goauth v0.25.0
 	github.com/grokify/gocharts/v2 v2.27.1
